@@ -5,7 +5,7 @@ export default function About() {
         <div>
           <h2 className="text-4xl font-bold text-white mb-6">About Me</h2>
           <p className="text-white/60 text-base leading-relaxed mb-4">
-            I'm Aman, a 3rd year B.Tech student at IIT Kanpur in Material Science & Engineering,
+            I&apos;m Aman, a 3rd year B.Tech student at IIT Kanpur in Material Science & Engineering,
             with a deep interest in systems programming, competitive programming, and quantitative finance.
           </p>
           <p className="text-white/60 text-base leading-relaxed mb-4">

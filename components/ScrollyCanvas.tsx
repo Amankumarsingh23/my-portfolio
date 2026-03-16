@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef } from 'react';
-import { useScroll, useTransform, motion } from 'framer-motion';
+import { useScroll } from 'framer-motion';
 
 const TOTAL_FRAMES = 119;
 const FRAME_PATH = (i: number) =>
